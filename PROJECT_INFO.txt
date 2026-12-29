@@ -1,0 +1,5 @@
+CN5006 Week 10 Online Library MERN project
+Prepared from the supplied backend and frontend lab tutorial.
+Main task-specific React components: 5.
+Backend default port: 5001. Frontend default port: 5173.
+Database: BooksData. Collection: BookCollection2.
